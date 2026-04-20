@@ -1,0 +1,6 @@
+packages:
+  - shell
+  - app-next
+  - app-webcomp
+  - app-spa
+  - server

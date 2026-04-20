@@ -1,0 +1,18 @@
+{
+  "name": "micro-frontend-demo",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"pnpm --filter shell dev\" \"pnpm --filter app-next dev\" \"pnpm --filter app-webcomp dev\" \"pnpm --filter app-spa dev\" \"pnpm --filter server dev\"",
+    "dev:shell": "pnpm --filter shell dev",
+    "dev:next": "pnpm --filter app-next dev",
+    "dev:webcomp": "pnpm --filter app-webcomp dev",
+    "dev:spa": "pnpm --filter app-spa dev",
+    "dev:server": "pnpm --filter server dev"
+  },
+  "devDependencies": {
+    "concurrently": "9.1.2"
+  },
+  "dependencies": {
+    "zustand": "^5.0.12"
+  }
+}
